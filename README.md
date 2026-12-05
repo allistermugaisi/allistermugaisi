@@ -55,7 +55,7 @@ Git · GitHub · Bitbucket
 - Huawei Certified ICT Associate (HCIA) – Datacom
 - Huawei Certified ICT Associate (HCIA) – Storage
 - Huawei Certified ICT Professional (HCIP) – Datacom *(In Progress)*
-- Huawei Certified ICT Professional (HCIP) – Storage *(In Progress)*
+- Huawei Certified ICT Professional (HCIP) – Storage
 
 ---
 
